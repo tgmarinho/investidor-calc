@@ -87,7 +87,20 @@ A aplicação possui uma interface moderna com tema dark, organizada em abas:
 
 ## 📚 Baseado na CVM
 
-Este projeto é inspirado na [Calculadora do Investidor](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor) desenvolvida pela Comissão de Valores Mobiliários (CVM), oferecendo as mesmas funcionalidades em uma interface web moderna.
+Este projeto é inspirado na **[Calculadora do Investidor oficial da CVM](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor)**, desenvolvida pela Comissão de Valores Mobiliários (CVM), oferecendo as mesmas funcionalidades em uma interface web moderna.
+
+### 🔗 Links Oficiais
+- **Calculadora CVM Original**: [https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor)
+- **Portal do Investidor**: [https://www.gov.br/investidor](https://www.gov.br/investidor)
+
+### 📱 Sobre a Calculadora Oficial
+A calculadora oficial da CVM é uma calculadora financeira escolar gratuita que funciona offline após instalada no celular. Ela oferece:
+- Operações aritméticas básicas
+- Funções financeiras (PMT, VP, VF, n, i)
+- Simulação de financiamentos (Price e SAC)
+- Orçamento doméstico
+- Cálculos de acréscimos/descontos sucessivos
+- Produtórios de fatores
 
 ## 🤝 Contribuição
 
