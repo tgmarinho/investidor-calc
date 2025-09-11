@@ -5,6 +5,14 @@
 import "./src/env.js";
 
 /** @type {import("next").NextConfig} */
-const config = {};
+const config = {
+  output: 'export',
+  trailingSlash: true,
+  images: {
+    unoptimized: true
+  },
+  basePath: process.env.NODE_ENV === 'production' ? '/investidor-calc' : '',
+  assetPrefix: process.env.NODE_ENV === 'production' ? '/investidor-calc/' : '',
+};
 
 export default config;
