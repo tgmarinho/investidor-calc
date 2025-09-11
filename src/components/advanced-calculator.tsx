@@ -62,10 +62,15 @@ export default function AdvancedCalculator() {
   const calculateSuccessiveChanges = () => {
     if (successiveChanges.length === 0) return;
 
-    let result = successiveChanges[0].value;
+    const firstChange = successiveChanges[0];
+    if (!firstChange) return;
+
+    let result = firstChange.value;
 
     for (let i = 1; i < successiveChanges.length; i++) {
       const change = successiveChanges[i];
+      if (!change) continue;
+
       const multiplier =
         change.type === "increase"
           ? 1 + change.percentage / 100
