@@ -1,120 +1,43 @@
-# Calculadora do Investidor
+# Investor Calculator
 
-Uma calculadora financeira escolar desenvolvida com Next.js, React e shadcn/ui, baseada na [Calculadora do Investidor da CVM](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor).
+A school-style financial calculator built with Next.js, React, and shadcn/ui. It mirrors the [CVM Investor Calculator](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor) (Brazil's securities regulator) in a modern web interface.
 
-## 🚀 Funcionalidades
+**Live demo:** https://tgmarinho.github.io/investidor-calc/
 
-### 📱 Calculadora Básica
-- Operações aritméticas básicas (+, -, ×, ÷)
-- Interface intuitiva com teclado numérico
-- Tema dark moderno
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?logo=shadcnui&logoColor=white)
 
-### 💰 Funções Financeiras
-- **PMT** - Cálculo de pagamentos periódicos
-- **VP** - Valor Presente
-- **VF** - Valor Futuro
-- **n** - Número de períodos
-- **i** - Taxa de juros
-- **TIR** - Taxa Interna de Retorno
-- **VPL** - Valor Presente Líquido
+## Features
 
-### 🏠 Simulação de Financiamentos
-- **Sistema Price** (Francês) - Prestações fixas
-- **Sistema SAC** (Amortizações Constantes) - Amortização fixa
-- Planilha completa de pagamentos
-- Resumo financeiro detalhado
+The calculator is split into tabs:
 
-### 📊 Orçamento Doméstico
-- Controle de receitas e despesas
-- Categorização por tipo
-- Cálculo automático de saldo
-- Interface visual intuitiva
+- **Basic** — arithmetic calculator with a numeric keypad.
+- **Financial** — PMT, present value, future value, number of periods, interest rate, IRR, and NPV.
+- **Loans** — Price (fixed installments) and SAC (constant amortization) simulations, with a full payment table and summary.
+- **Budget** — track income and expenses by category, with an automatic balance.
+- **Advanced** — successive markups and discounts, product of factors, and accumulated price indexes.
 
-### 🔢 Cálculos Avançados
-- **Acréscimos/Descontos Sucessivos** - Cálculo de variações percentuais em sequência
-- **Produtório de Fatores** - Multiplicação de múltiplos valores
-- **Índices de Atualização de Preços** - Cálculo de inflação acumulada
+It is responsive, works offline once loaded, and ships with a dark theme.
 
-## 🛠️ Tecnologias Utilizadas
+## Stack
 
-- **Next.js 15** - Framework React
-- **TypeScript** - Tipagem estática
-- **Tailwind CSS** - Estilização
-- **shadcn/ui** - Componentes de interface
-- **Lucide React** - Ícones
-- **T3 Stack** - Stack de desenvolvimento
+Next.js 15 (App Router), TypeScript, Tailwind CSS, shadcn/ui, and Lucide icons.
 
-## 🚀 Como Executar
+## Run locally
 
-1. Clone o repositório:
-```bash
-git clone <url-do-repositorio>
-cd investidor-calc
-```
-
-2. Instale as dependências:
 ```bash
 npm install
-```
-
-3. Execute o projeto:
-```bash
 npm run dev
 ```
 
-4. Acesse no navegador:
-```
-http://localhost:3000
-```
+Open http://localhost:3000.
 
-## 📱 Interface
+## About the CVM calculator
 
-A aplicação possui uma interface moderna com tema dark, organizada em abas:
+This project is inspired by the official [CVM Investor Calculator](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor), a free educational tool. It offers the same set of functions in a web app.
 
-- **Básica** - Calculadora aritmética tradicional
-- **Financeira** - Funções financeiras avançadas
-- **Financiamentos** - Simulações Price e SAC
-- **Orçamento** - Controle financeiro doméstico
-- **Avançado** - Cálculos complexos e produtórios
+## License
 
-## 🎯 Características
-
-- ✅ **Responsiva** - Funciona em desktop e mobile
-- ✅ **Tema Dark** - Interface moderna e confortável
-- ✅ **Offline** - Funciona sem conexão com internet
-- ✅ **Gratuita** - Desenvolvida para fins educacionais
-- ✅ **Baseada na CVM** - Segue os padrões da Comissão de Valores Mobiliários
-
-## 📚 Baseado na CVM
-
-Este projeto é inspirado na **[Calculadora do Investidor oficial da CVM](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor)**, desenvolvida pela Comissão de Valores Mobiliários (CVM), oferecendo as mesmas funcionalidades em uma interface web moderna.
-
-### 🔗 Links Oficiais
-- **Calculadora CVM Original**: [https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor](https://www.gov.br/investidor/pt-br/ferramentas/calculadora-do-investidor)
-- **Portal do Investidor**: [https://www.gov.br/investidor](https://www.gov.br/investidor)
-
-### 📱 Sobre a Calculadora Oficial
-A calculadora oficial da CVM é uma calculadora financeira escolar gratuita que funciona offline após instalada no celular. Ela oferece:
-- Operações aritméticas básicas
-- Funções financeiras (PMT, VP, VF, n, i)
-- Simulação de financiamentos (Price e SAC)
-- Orçamento doméstico
-- Cálculos de acréscimos/descontos sucessivos
-- Produtórios de fatores
-
-## 🤝 Contribuição
-
-Contribuições são bem-vindas! Sinta-se à vontade para:
-
-- Reportar bugs
-- Sugerir melhorias
-- Adicionar novas funcionalidades
-- Melhorar a documentação
-
-## 📄 Licença
-
-Este projeto é desenvolvido para fins educacionais e está disponível sob a licença MIT.
-
----
-
-**Desenvolvido com 🤖 (IA) usando Cursor, Next.js e shadcn/ui**
+MIT. Built for educational purposes.
